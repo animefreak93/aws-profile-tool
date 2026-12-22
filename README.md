@@ -110,3 +110,7 @@ If the computer already has AWS profiles, the tool asks what to do:
 
 The tool uses the standard AWS locations, and follows `AWS_CONFIG_FILE` and `AWS_SHARED_CREDENTIALS_FILE` if they
 are set.
+
+## License
+
+[MIT](LICENSE)
