@@ -1,0 +1,13 @@
+# Backups hold AWS config and may hold access keys
+backups/
+*.zip
+config
+credentials
+*.bak-*
+
+# Made by "awsprofiles.py install"; they contain paths from this computer
+/awstool
+/awstool.cmd
+
+__pycache__/
+*.pyc
